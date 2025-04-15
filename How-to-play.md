@@ -3,6 +3,9 @@
 
 Acquire is a strategic board game where players build hotel chains, buy stocks, and compete to become the wealthiest investor by the end of the game. This guide walks you through each phase of the game and what to expect.
 
+
+![fhwinj](https://github.com/user-attachments/assets/fb9e0773-5525-415a-bb63-8b6d99d327d2)
+
 ---
 
 ## 🏠 Home Page
