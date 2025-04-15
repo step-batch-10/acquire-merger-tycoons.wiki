@@ -1,7 +1,7 @@
 > Flows  
-- [game-flow](Game Flow)  
-- [player-flow](Player Flow)  
-- [game-setup-flow](Game Setup Flow)  
-- [merge-flow](Merge Flow)  
-- [buying-stocks-flow](Buying Stocks Flow)  
-- [game-tally-flow](Game Tally Flow)
+- [[Game Flow]]  
+- [[Player Flow]]  
+- [[Game Setup Flow]]  
+- [[Merge Flow]]  
+- [[Buying Stocks Flow]]  
+- [[Game Tally Flow]]
