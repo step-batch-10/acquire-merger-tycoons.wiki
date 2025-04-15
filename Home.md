@@ -3,6 +3,9 @@
 Welcome to the official wiki for our **Acquire Game Project**!  
 This wiki provides all the essential documentation, resources, and guides for understanding and contributing to the project.
 
+
+![fhwinj](https://github.com/user-attachments/assets/0e115525-fe28-4b2e-aa27-034f28b8d8ea)
+
 ---
 
 ## Wiki Sections
