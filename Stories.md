@@ -1,6 +1,6 @@
 # User Stories - Acquire Game Project
 
-## 🏠 HOME PAGE
+## HOME PAGE
 
 ### Login
 - **As a** person who likes to play Acquire  
@@ -9,7 +9,7 @@
 
 ### Quick Play
 - **As a** player who likes to play Acquire  
-- **I want** to join game  
+- **I want** to join a game  
 - **Because** I want to play  
 
 ### Create New Room
@@ -29,12 +29,12 @@
 
 ### Joining Room
 - **As a** player  
-- **I want** to join to a room that my friend created  
+- **I want** to join a room that my friend created  
 - **Because** I want to play with my friends  
 
 ---
 
-## ⏳ WAITING PAGE
+## WAITING PAGE
 
 ### Lobby / Waiting Room
 - **As a** player  
@@ -48,7 +48,7 @@
 
 ---
 
-## ⚙️ GAME SETUP
+## GAME SETUP
 
 ### Determine First Player
 - **As a** player  
@@ -67,7 +67,7 @@
 
 ---
 
-## 🎮 GAME
+## GAME
 
 ### Placing a Tile
 - **As a** player  
@@ -111,7 +111,7 @@
 
 ---
 
-## 📊 GAME RESOURCES
+## GAME RESOURCES
 
 ### Displaying Info Cards
 - **As a** player  
@@ -125,7 +125,7 @@
 
 ---
 
-## 🔀 MERGER
+## MERGER
 
 ### Indicating the Tile Which Initiates the Merge
 - **As a** player  
@@ -154,7 +154,7 @@
 
 ---
 
-## 🔁 DURING GAME
+## DURING GAME
 
 ### Identifying and Removing Dead Tiles
 - **As a** player  
@@ -178,7 +178,7 @@
 
 ---
 
-## 🏁 END OF GAME
+## END OF GAME
 
 ### Distributing End-Game Bonuses
 - **As a** player  
