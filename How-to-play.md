@@ -1,14 +1,10 @@
-
 # How to Play Acquire
 
 Acquire is a strategic board game where players build hotel chains, buy stocks, and compete to become the wealthiest investor by the end of the game. This guide walks you through each phase of the game and what to expect.
 
-
-![fhwinj](https://github.com/user-attachments/assets/fb9e0773-5525-415a-bb63-8b6d99d327d2)
-
 ---
 
-## 🏠 Home Page
+## Home Page
 
 When you enter the game:
 - **Login** to start playing.
@@ -20,7 +16,7 @@ When you enter the game:
 
 ---
 
-## ⏳ Waiting Page (Lobby)
+## Waiting Page (Lobby)
 
 Once you’ve joined or created a game:
 - You’ll wait in the **Lobby** until enough players have joined.
@@ -28,7 +24,7 @@ Once you’ve joined or created a game:
 
 ---
 
-## 🧩 Game Setup
+## Game Setup
 
 Before the game begins:
 - The system randomly **determines who goes first**.
@@ -37,7 +33,7 @@ Before the game begins:
 
 ---
 
-## 🎮 Game Play
+## Game Play
 
 During your turn:
 - **Place a tile** on the board to build or expand a hotel.
@@ -51,7 +47,7 @@ During your turn:
 
 ---
 
-## 📊 Game Resources
+## Game Resources
 
 Throughout the game:
 - **Stock information cards** show hotel values and available stocks.
@@ -59,7 +55,7 @@ Throughout the game:
 
 ---
 
-## 🔁 Mergers
+## Mergers
 
 When two hotel chains connect:
 - The tile that triggers the merge is **highlighted**.
@@ -70,7 +66,7 @@ When two hotel chains connect:
 
 ---
 
-## 🔄 During Game
+## During Game
 
 The game includes quality-of-life features such as:
 - **Dead tiles are detected and removed** to prevent invalid moves.
@@ -80,7 +76,7 @@ The game includes quality-of-life features such as:
 
 ---
 
-## 🏁 End of Game
+## End of Game
 
 Once the game ends:
 - **End-game bonuses** are distributed to players with shares in active hotels.
