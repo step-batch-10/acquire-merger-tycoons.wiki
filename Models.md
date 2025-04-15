@@ -1,3 +1,4 @@
+## Hotel Name Type 
 ```ts
 export type HotelName =
   | "Tower"
@@ -7,7 +8,10 @@ export type HotelName =
   | "American"
   | "Imperial"
   | "Continental";
+```
 
+## Tile Interface
+```ts
 export interface Tile {
   label: string;
   isIndependent: boolean;
@@ -15,7 +19,9 @@ export interface Tile {
 
   getAdjascentTiles(): void;
 }
-
+```
+## Hotel Interface
+```ts
 export interface Hotel {
   id: HotelName;
   isActive: boolean;
@@ -30,7 +36,9 @@ export interface Hotel {
   calculateSharePrice(): number;
   updateStocks(): void;
 }
-
+```
+## Player Interface
+```ts
 export interface Player {
   id: string;
   name: string;
@@ -47,7 +55,9 @@ export interface Player {
 
   getTotalWorth(): number;
 }
-
+```
+## Game Interface
+```ts
 export interface Game {
   id: string;
   players: Player[];
@@ -70,7 +80,10 @@ export interface Game {
   checkEndGame(): boolean;
   tallyScore(): Player[];
 }
+```
 
+## Room Interface
+```ts
 export interface Room {
   id: string;
   players: Player[];
