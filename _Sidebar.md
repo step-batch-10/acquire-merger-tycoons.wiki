@@ -1,14 +1,3 @@
-> Flows  
-- [[Game Flow]]  
-- [[Player Flow]]  
-- [[Game Setup Flow]]  
-- [[Merge Flow]]  
-- [[Buying Stocks Flow]]  
-- [[Game Tally Flow]]
-
-
-> Mockups
-- [[Mockups]]
-
-> Models
-- [[Models]]
+1. [[Flows]] 
+2. [[Mockups]]
+3.  [[Models]]
